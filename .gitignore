@@ -59,7 +59,7 @@ docker-compose.*.local.yml
 Thumbs.db
 
 # Local data and generated artifacts
-data/*.csv
+
 sent_emails/
 
 # Python wheel / egg
